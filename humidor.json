@@ -1,7 +1,7 @@
 {
-  "humidity": 55.32,
-  "temperature_f": 71.91,
-  "timestamp": "2026-12-14T04:52:45.357735+00:00",
+  "humidity": 55.21,
+  "temperature_f": 71.87,
+  "timestamp": "2026-12-14T05:08:02.366157+00:00",
   "status": "ok",
   "humidity_min": 55.0,
   "humidity_max": 75.0,
